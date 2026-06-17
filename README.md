@@ -1,6 +1,6 @@
 <table border="0" width="100%">
   <tr>
-    <td align="left" valign="top" width="65%">
+    <td align="left" valign="top" width="60%">
       <h1>Hi! I'm Zülfücan Karakuş! 👋</h1>
       <h3>Full-Stack Software Engineer & Mobile Developer</h3>
       <p>
@@ -10,8 +10,8 @@
         <img src="https://komarev.com/ghpvc/?username=zulfucankarakus&color=blue&style=flat-square&label=Profile+views" alt="Profile Views"/>
       </p>
     </td>
-    <td align="right" valign="top" width="35%">
-      <img src="https://raw.githubusercontent.com/knetic0/knetic0/main/coding.png" width="220" alt="Coding From Home"/>
+    <td align="right" valign="top" width="40%">
+      <img src="https://camo.githubusercontent.com/e57e0055b4687ec058cefc0ae09edac4926ad06321dd1ac4eb54898142d158aa/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4d3967624264396e6244724f5475314d71782f67697068792e676966" width="280" alt="Coding Cat GIF"/>
     </td>
   </tr>
 </table>
@@ -45,7 +45,7 @@
 ```javascript
 const zulfucan = {
   pronouns: "He" | "Him",
-  code: ["Java", "JavaScript", "TypeScript", "SQL", "Python", "Swift"],
+  code: ["Java", "Swift", "JavaScript", "TypeScript", "SQL", "Python"],
   askMeAbout: ["backend architecture", "mobile dev", "microservices", "ai integration"],
   technologies: {
     backEnd: {
@@ -59,17 +59,5 @@ const zulfucan = {
     databases: ["Oracle SQL", "MongoDB Atlas"],
     architecture: ["Microservices", "N-Tier Architecture"],
     devops_tools: ["Jenkins", "Bitbucket", "Git", "Railway", "EAS Build"]
-  },
-  featuredProjects: {
-    ezAdisyon: {
-      type: "Commercial SaaS POS System",
-      tech: "React Native, WebSockets, MongoDB Atlas",
-      ai_features: "Google Gemini 2.0 Flash AI for predictive analytics & staffing insights"
-    },
-    smartSavings: {
-      type: "Enterprise Mobile Banking App",
-      tech: "Java Spring Boot 3.2, Expo SDK 54, MongoDB",
-      ai_features: "Google Gemini AI for portfolio optimization & Google Cloud Vision API"
-    }
   }
 };

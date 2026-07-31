@@ -29,9 +29,12 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/>&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original.svg" alt="jquery" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="jenkins" width="40" height="40"/>
 </p>
 
@@ -42,19 +45,21 @@
 ```javascript
 const zulfucan = {
   pronouns: "He" | "Him",
-  code: ["Java", "Swift", "JavaScript", "TypeScript", "SQL", "Python"],
-  askMeAbout: ["backend architecture", "mobile dev", "microservices", "ai integration"],
+  code: ["Java", "Swift", "JavaScript", "TypeScript", "SQL", "Python", "PHP", "Go"],
+  askMeAbout: ["backend architecture", "mobile dev", "microservices", "ai integration", "SaaS development", "data engineering"],
   technologies: {
     backEnd: {
       java: ["Java 21", "Spring Boot", "Spring Framework", "JDBC"],
-      apis: ["gRPC", "REST API", "SOAP"],
+      python_and_go: ["FastAPI", "Go Data Plane"],
+      apis: ["gRPC", "REST API", "SOAP", "WebSockets"],
       testing: ["Karate", "JUnit"]
     },
     frontEnd: {
       frameworks: ["React Native", "React", "jQuery"]
     },
-    databases: ["Oracle SQL", "MongoDB Atlas"],
-    architecture: ["Microservices", "N-Tier Architecture"],
-    devops_tools: ["Jenkins", "Bitbucket", "Git", "Railway", "EAS Build"]
+    databases: ["Oracle SQL", "MongoDB Atlas", "PostgreSQL", "ClickHouse"],
+    architecture: ["Microservices", "N-Tier Architecture", "SaaS", "Multi-tenant"],
+    ai_and_data: ["Gemini 2.0", "Claude 3.5", "GPT-4o", "OpenAI Whisper", "vLLM", "spaCy"],
+    devops_tools: ["Jenkins", "Bitbucket", "Git", "Railway", "EAS Build", "TestFlight", "Docker", "Kubernetes", "Terraform"]
   }
 };
